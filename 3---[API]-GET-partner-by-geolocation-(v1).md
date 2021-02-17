@@ -1,0 +1,1 @@
+2 - [API] GET partner by id (v1)
